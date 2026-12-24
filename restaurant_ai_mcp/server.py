@@ -11,7 +11,7 @@ review analysis, and allergen checking.
 
 import sys, os
 sys.path.insert(0, os.path.expanduser('~/clawd/meok-labs-engine/shared'))
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 from datetime import datetime, timezone
